@@ -8,6 +8,8 @@ Overview
 
 Parallel-flow microfluidic reactors enable high-throughput screening and continuous synthesis of nanoparticles, where residence time and product morphology depend heavily on precise volumetric flow control. In practice, flow rates are often tuned empirically, and simplified analytical models frequently diverge from experimental behavior due to fabrication tolerances, channel-to-channel variations, and non-ideal fluidics.
 
+This project applies Gaussian Process Regression (GPR) using GPflow to model pressure-dependent flow rates in a four-channel parallel microfluidic reactor. GPR was selected because it provides both flow-rate predictions and estimates of predictive uncertainty, which are useful when working with limited experimental data.
+
 
 Objectives
 
