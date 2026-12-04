@@ -8,13 +8,19 @@ Overview
 
 Parallel-flow microfluidic reactors enable high-throughput screening and continuous synthesis of nanoparticles, where residence time and product morphology depend heavily on precise volumetric flow control. In practice, flow rates are often tuned empirically, and simplified analytical models frequently diverge from experimental behavior due to fabrication tolerances, channel-to-channel variations, and non-ideal fluidics.
 
+
+Objectives
+
 This repository implements Gaussian Process Regression (GPR) using GPflow to:
 
-Model the pressure–flow rate relationship and quantify predictive uncertainty (95% confidence intervals) across individual channels and grouped equal-resistance channels (Channels 2, 3, and 4) in a four-channel parallel microfluidic reactor.
+- Model the pressure–flow rate relationship for individual microfluidic channels.
+- Quantify predictive uncertainty (95% confidence intervals) across individual channels and grouped equal-resistance channels (Channels 2, 3, and 4) in a four-channel parallel microfluidic reactor.
+- Compare three covariance kernels:
+  - Linear + Bias
+  - Squared Exponential
+  - Polynomial
+- Compare GPR predictions against classical Ordinary Least Squares (OLS) Linear Regression.
 
-Compare three covariance kernels (Linear + Bias, Squared Exponential, and Polynomial) against classical Ordinary Least Squares (OLS) Linear Regression.
-
-Model the residual discrepancy between experimental total flow rates and first-principles Hagen–Poiseuille analytical predictions.
 
 
 
