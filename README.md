@@ -24,7 +24,8 @@ This repository implements Gaussian Process Regression (GPR) using GPflow to:
 - Compare GPR predictions against classical Ordinary Least Squares (OLS) Linear Regression.
 
 
-
+Future Work
+Future work will extend this methodology to a 16-channel parallel microfluidic reactor and evaluate the system using the actual reagents required for rhodium nanoparticle synthesis. The mixture of these reagents may introduce nonlinear flow behavior that is not observed in the current water-based experiments. GPR will be used to capture these nonlinear relationships while quantifying predictive uncertainty, with the goal of improving flow-rate and residence-time control during high-throughput nanoparticle synthesis.
 
 
 
