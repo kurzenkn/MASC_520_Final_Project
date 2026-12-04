@@ -17,7 +17,7 @@ This repository implements Gaussian Process Regression (GPR) using GPflow to:
 
 - Model the pressure–flow rate relationship for individual microfluidic channels.
 - Quantify predictive uncertainty (95% confidence intervals) across individual channels and grouped equal-resistance channels (Channels 2, 3, and 4) in a four-channel parallel microfluidic reactor.
-- Compare three covariance kernels:
+- Evaluate three covariance kernels to compare different representations of the pressure-to-flow-rate relationship:
   - Linear + Bias
   - Squared Exponential
   - Polynomial
